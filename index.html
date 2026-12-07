@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>INVIT ELEC – Tarifs</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff5f6;--ink:#4a2030;--muted:#8a5b6b;--rose:#d94f7a;--rose2:#f4a6bd;--card:#ffffffcc;--line:#f3c9d6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a111c;--ink:#fde8ee;--muted:#d9a5b6;--rose:#f27aa0;--rose2:#8d3556;--card:#3b1a28cc;--line:#5a2a3f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2a111c;--ink:#fde8ee;--muted:#d9a5b6;--rose:#f27aa0;--rose2:#8d3556;--card:#3b1a28cc;--line:#5a2a3f;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font-family:Jost,system-ui,sans-serif;line-height:1.5;overflow-x:hidden}
+h1,h2,.price{font-family:"Cormorant Garamond",Georgia,serif}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem 1.5rem;position:relative;overflow:hidden;perspective:700px;
+background:radial-gradient(circle at 50% 30%,var(--rose2) 0,transparent 60%),var(--bg)}
+.mark{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1.5px solid var(--rose);font-size:2.6rem;box-shadow:0 10px 40px #d94f7a44;animation:beat 2.4s ease-in-out infinite}
+.hero h1{font-size:clamp(2.6rem,11vw,5rem);font-weight:700;letter-spacing:.02em;margin-top:1.2rem;line-height:1.05}
+.hero p{color:var(--muted);max-width:30ch;margin:.8rem auto 1.8rem;font-size:1.1rem}
+.btn{display:inline-block;background:var(--rose);color:#fff;text-decoration:none;font-weight:600;padding:.9rem 1.8rem;border-radius:999px;box-shadow:0 8px 24px #d94f7a55;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.f{position:absolute;top:-10%;font-size:var(--s,1.6rem);opacity:.85;animation:fall var(--d,12s) linear infinite;animation-delay:var(--l,0s);left:var(--x);transform-style:preserve-3d;pointer-events:none}
+@keyframes fall{0%{transform:translate3d(0,-10vh,0) rotateY(0) rotateX(0)}50%{transform:translate3d(30px,55vh,120px) rotateY(180deg) rotateX(40deg)}100%{transform:translate3d(-20px,115vh,-60px) rotateY(360deg) rotateX(80deg)}}
+@keyframes beat{50%{transform:scale(1.08)}}
+section.ev{padding:4.5rem 1.5rem;text-align:center;position:relative;overflow:hidden;border-top:1px solid var(--line)}
+section.ev:nth-of-type(even){background:linear-gradient(180deg,var(--card),transparent)}
+.big{font-size:5.5rem;line-height:1;display:block;margin-bottom:.4rem}
+.cake{animation:sway 3.5s ease-in-out infinite;font-size:8rem}
+@keyframes sway{50%{transform:rotate(4deg) translateY(-6px)}}
+.ev h2{font-size:clamp(2rem,8vw,3rem);font-weight:700}
+.ev .sub{color:var(--muted);margin:.3rem 0 1rem}
+.price{font-size:clamp(3.6rem,18vw,6rem);font-weight:700;color:var(--rose);line-height:1}
+.price small{font-size:.35em;font-weight:500;color:var(--muted);margin-left:.2em}
+.row{margin-top:1.4rem}
+.deco{display:flex;justify-content:center;gap:.6rem;font-size:1.6rem;margin-bottom:1rem}
+.deco span{animation:beat 2.8s ease-in-out infinite}
+.deco span:nth-child(2){animation-delay:.4s}.deco span:nth-child(3){animation-delay:.8s}
+.grid{display:grid;gap:1rem;max-width:760px;margin:1.6rem auto 0;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.2rem}
+.mini b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.4rem}
+.mini .price{font-size:2.6rem}
+footer{padding:3rem 1.5rem;text-align:center;color:var(--muted);border-top:1px solid var(--line)}
+footer .btn{margin-top:1rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="accueil">
+  <span class="f" style="--x:8%;--d:11s">🌸</span><span class="f" style="--x:22%;--d:14s;--l:-4s;--s:1.2rem">💗</span>
+  <span class="f" style="--x:38%;--d:12s;--l:-7s;--s:2rem">🌷</span><span class="f" style="--x:55%;--d:15s;--l:-2s">💖</span>
+  <span class="f" style="--x:70%;--d:10s;--l:-6s;--s:1.3rem">🌹</span><span class="f" style="--x:84%;--d:13s;--l:-9s;--s:1.8rem">🌸</span>
+  <span class="f" style="--x:92%;--d:16s;--l:-3s;--s:1.2rem">💗</span>
+  <div class="mark" aria-hidden="true">💌</div>
+  <h1>INVIT ELEC</h1>
+  <p>Tarifs de nos invitations électroniques</p>
+  <a class="btn" href="#mariage">Voir les tarifs</a>
+</header>
+
+<section class="ev" id="mariage">
+  <div class="deco" aria-hidden="true"><span>💐</span><span>💍</span><span>🌸</span></div>
+  <h2>Mariage</h2>
+  <p class="sub">Une invitation électronique élégante pour le plus beau jour.</p>
+  <div class="price">70 $</div>
+  <div class="row"><a class="btn wa" data-ev="le mariage" href="#">Discuter sur WhatsApp</a></div>
+</section>
+
+<section class="ev" id="anniversaire">
+  <span class="big cake" aria-hidden="true">🎂</span>
+  <div class="deco" aria-hidden="true"><span>🎈</span><span>🎉</span><span>🎁</span></div>
+  <h2>Anniversaire</h2>
+  <p class="sub">Une fête joyeuse, une invitation qui donne le sourire.</p>
+  <div class="price">30 $</div>
+  <div class="row"><a class="btn wa" data-ev="l’anniversaire" href="#">Discuter sur WhatsApp</a></div>
+</section>
+
+<section class="ev" id="autres">
+  <div class="deco" aria-hidden="true"><span>🥂</span><span>🕊️</span><span>✨</span></div>
+  <h2>Autres événements</h2>
+  <p class="sub">Chaque occasion mérite sa belle invitation.</p>
+  <div class="grid">
+    <div class="mini"><b>Kitchen party</b><div class="price">45 $</div></div>
+    <div class="mini"><b>Baptême</b><div class="price">25 $</div></div>
+    <div class="mini"><b>Autre événement</b><div class="price" style="font-size:1.6rem;padding:.6rem 0">Sur demande</div></div>
+  </div>
+  <div class="row"><a class="btn wa" data-ev="un autre événement" href="#">Discuter sur WhatsApp</a></div>
+</section>
+
+<footer>
+  <p>Une question sur nos tarifs ? Écrivez-nous directement.</p>
+  <a class="btn wa" data-ev="vos tarifs" href="#">Nous écrire sur WhatsApp</a>
+</footer>
+
+<script>
+document.querySelectorAll('.wa').forEach(function(a){
+  var t='Bonjour INVIT ELEC, je souhaite discuter des tarifs pour '+a.dataset.ev+'.';
+  a.href='https://wa.me/243854815249?text='+encodeURIComponent(t);
+  a.target='_blank';a.rel='noopener';
+});
+</script>
+</body>
+</html>
